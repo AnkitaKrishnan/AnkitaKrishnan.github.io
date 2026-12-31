@@ -31,8 +31,8 @@ p,ul{margin:0}ul{padding:0;list-style:none}a{color:inherit}img{max-width:100%;di
 #sky{position:fixed;inset:0;height:100vh;height:100lvh;z-index:0;background:var(--top,#8fb4d8) url(garden/day.jpg) 62% 100%/cover no-repeat}
 #sky:not(.dusk){filter:saturate(1.38) contrast(1.05)}
 #sky.dusk{background-color:#2c2b52;background-image:url(garden/dusk.jpg)}
-@media(max-aspect-ratio:1/1){#sky{background-size:auto 62%}#sky::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--top,#8fb4d8) 38%,transparent 55%)}#sky.dusk::before{--top:#2c2b52}#sky.on::before{display:none}}
-#sky canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}#sky.on canvas{opacity:1}
+@media(max-aspect-ratio:1/1){#sky{background-size:auto 62%}#sky::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--top,#8fb4d8) 38%,transparent 55%)}#sky.dusk::before{--top:#2c2b52}#sky.on:not(.still)::before{display:none}}
+#sky canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}#sky.on canvas{opacity:1}#sky.still canvas{opacity:0;transition:none}
 #home::before{content:'';position:absolute;inset:0;background:radial-gradient(46% 52% at 8% 46%,#f1f5f8b8,#f1f5f880 45%,#f1f5f800);pointer-events:none}
 @media(max-width:1000px),(max-aspect-ratio:1/1){#home::before{display:none}}
 .intro{position:relative}
@@ -276,7 +276,9 @@ const flock=(n,near,far,size,blur)=>{const m=new T.ShaderMaterial({uniforms:{map
 const flocks=[flock(small?70:130,8,17,.085,0),flock(small?8:14,2.2,4,.06,9)],O=new T.Object3D;
 const drift=(dt,t)=>{for(const{o,f}of flocks){f.forEach((q,i)=>{q.y-=q.v*dt;q.x-=(.32+.25*Math.sin(t*.6+q.p))*dt;if(q.y<-.1*q.d||q.x<-.8*q.d){q.y=rr(.25,.5)*q.d;q.x=rr(-.4,.85)*q.d}O.position.set(EYE.x+q.x+Math.sin(t*1.1+q.p)*.12,EYE.y+q.y,EYE.z-q.d);O.rotation.set(t*q.v*2.4+q.p,t*q.v*1.5+q.p*2,q.p+Math.sin(t+q.p)*.6);O.scale.setScalar(q.s);O.updateMatrix();o.setMatrixAt(i,O.matrix)});o.instanceMatrix.needsUpdate=true}};
 
-let mode=-1;const look=k=>{if(k&&!dusk)k=0;if(k==mode)return;mode=k;const a=k?dusk:day;layers.forEach((m,i)=>m.uniforms.map.value=a[i]);skyC.value.set(D.sky[k]);R.setClearColor(D.sky[k]);tint.value.set(k?"#e3bccb":"#fff");box.classList.toggle("dusk",!!k)};
+/* until the evening layers are ready (or if the graphics card drops out) the still photograph shows instead */
+let mode=-1,lost=false;const look=k=>{const still=lost||!!(k&&!dusk);box.classList.toggle("still",still);box.classList.toggle("dusk",!!k);if(still||k==mode)return;mode=k;const a=k?dusk:day;layers.forEach((m,i)=>m.uniforms.map.value=a[i]);skyC.value.set(D.sky[k]);R.setClearColor(D.sky[k]);tint.value.set(k?"#e3bccb":"#fff")};
+R.domElement.addEventListener("webglcontextlost",e=>{e.preventDefault();lost=true;box.classList.add("still")});R.domElement.addEventListener("webglcontextrestored",()=>{lost=false;mode=-1});
 
 /* Framing: wide screens crop to the full garden, tall ones centre on house and tree under open sky */
 let W=1,Hh=1,win={};const size=()=>{W=box.clientWidth;Hh=box.clientHeight;R.setSize(W,Hh,false);const a=W/Hh,t=1-step(.7,1.45,a);let w=mix(1.06,.60,t),h=w/a,c=mix(0,.185,t),y0=-.255;if(a>1.5)y0=mix(-.255,-.215,step(1.5,2.2,a));win={l:c-w/2,r:c+w/2,b:y0,t:y0+h}};
@@ -300,7 +302,8 @@ for(const s of[home,contact])s.addEventListener("pointerdown",e=>{if(!e.target.c
 for(const n of["pointerup","pointercancel"])addEventListener(n,()=>down=null);
 const seen=()=>!document.hidden&&(scrollY<innerHeight||contact.getBoundingClientRect().top<innerHeight);
 drift(0,0);draw(0);box.append(R.domElement);box.classList.add("on");draw(0);
-plates("dusk").then(a=>{a.forEach(x=>R.initTexture(x));dusk=a;mode=-1;if(calm)draw(0)}).catch(()=>{});
+new Image().src="garden/dusk.jpg";
+(function evening(tries){plates("dusk").then(a=>{a.forEach(x=>R.initTexture(x));dusk=a;mode=-1;if(calm)draw(0)}).catch(()=>{if(tries)setTimeout(evening,3000,tries-1)})})(4);
 if(calm)addEventListener("scroll",()=>seen()&&draw(0),{passive:true});
 else{let last=0,sum=0,count=0;
  /* if a device cannot keep up, draw slightly fewer pixels rather than stutter */
