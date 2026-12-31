@@ -1,333 +1,312 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ankita Kumari — AI/ML Engineer building production-grade Generative AI & agentic systems." />
-  <title>Ankita Kumari · AI/ML Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+<meta charset="utf-8">
+<title>Ankita Kumari, AI Engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ankita Kumari, AI engineer in Bengaluru. Multi-agent and retrieval-augmented generation systems at H&MV Engineering and Shell.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24'%3E%3Cg fill='%23d43d72'%3E%3Cellipse cy='-6' rx='4' ry='5.4'/%3E%3Cellipse cy='-6' rx='4' ry='5.4' transform='rotate(72)'/%3E%3Cellipse cy='-6' rx='4' ry='5.4' transform='rotate(144)'/%3E%3Cellipse cy='-6' rx='4' ry='5.4' transform='rotate(216)'/%3E%3Cellipse cy='-6' rx='4' ry='5.4' transform='rotate(288)'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* Spring garden: blossom pink leads, moss supports, one crimson accent. One palette in every theme. */
+:root{--ink:#2c1c28;--soft:#665360;--pink:#f5e1e4;--pale:#faf5f4;--crimson:#a72f56;--moss:#26392f;--leaf:#a9cf8f;--wood:#7a4a3c;--line:#e6cdd2;--gut:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:62px}
+body{margin:0;color-scheme:light;background:#dfe9f2;color:var(--ink);font:400 17px/1.6 "Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shippori Mincho","Hiragino Mincho ProN",Georgia,serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:22px;line-height:1.25}
+p,ul{margin:0}ul{padding:0;list-style:none}a{color:inherit}img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--crimson);outline-offset:3px;border-radius:6px}
+.band{position:relative;z-index:1;padding:clamp(64px,8vw,112px) var(--gut)}.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;font-weight:700;text-decoration:none;background:var(--crimson);color:#fff;transition:transform .2s,background .2s}
+.btn:hover{background:#8c2346;transform:translateY(-2px)}.btn.alt{background:#fff;color:var(--ink)}.btn.alt:hover{background:var(--pale)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-  <!-- Background -->
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow" aria-hidden="true"></div>
 
-  <!-- Nav -->
-  <header class="nav" id="nav">
-    <a href="#hero" class="nav__brand">AK<span>.</span></a>
-    <nav class="nav__links" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a href="#contact" class="btn btn--ghost nav__cta">Let's talk</a>
-    <button class="nav__menu" id="menuBtn" aria-label="Toggle menu"><span></span><span></span></button>
-  </header>
+<style>
+#sky{position:fixed;inset:0;height:100vh;height:100lvh;z-index:0;background:var(--top,#8fb4d8) url(garden/day.jpg) 62% 100%/cover no-repeat}
+#sky:not(.dusk){filter:saturate(1.38) contrast(1.05)}
+#sky.dusk{background-color:#2c2b52;background-image:url(garden/dusk.jpg)}
+@media(max-aspect-ratio:1/1){#sky{background-size:auto 62%}#sky::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--top,#8fb4d8) 38%,transparent 55%)}#sky.dusk::before{--top:#2c2b52}#sky.on::before{display:none}}
+#sky canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}#sky.on canvas{opacity:1}
+#home::before{content:'';position:absolute;inset:0;background:radial-gradient(46% 52% at 8% 46%,#f1f5f8b8,#f1f5f880 45%,#f1f5f800);pointer-events:none}
+@media(max-width:1000px),(max-aspect-ratio:1/1){#home::before{display:none}}
+.intro{position:relative}
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;gap:28px;padding:10px var(--gut);transition:background .3s,box-shadow .3s}
+header.solid{background:#fffafb;box-shadow:0 1px 0 var(--line)}
+header>a{font:700 21px "Shippori Mincho",Georgia,serif;text-decoration:none;margin-right:auto;padding:8px 0}
+header nav{display:flex;gap:4px}header nav a{padding:10px 14px;text-decoration:none;font-weight:500;border-radius:99px}header nav a:hover{background:#ffffffb0}header.solid nav a:hover{background:var(--pink)}
+#menu{display:none;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:#fff;color:var(--ink);font:700 16px inherit;font-family:inherit;cursor:pointer}
+header.solid #menu{background:var(--pink)}
+@media(max-width:760px){#menu{display:block}header nav{display:none;position:absolute;top:100%;right:var(--gut);flex-direction:column;background:#fff;border-radius:18px;padding:8px;box-shadow:0 14px 40px #35182f30;width:210px}header.open nav{display:flex;animation:unfold .24s cubic-bezier(.2,.7,.2,1)}}
+@keyframes unfold{from{opacity:0;translate:0 -8px}}
+#home{position:relative;z-index:1;height:100vh;height:100svh;min-height:600px;padding:0 var(--gut);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+#home:active{cursor:grabbing}
+.intro{padding-top:clamp(92px,21vh,210px)}.intro>*{max-width:clamp(300px,31vw,440px)}
+h1{font-size:clamp(44px,6.6vw,82px);line-height:1;letter-spacing:-.01em}
+.intro p{font-size:clamp(17px,1.6vw,20px);line-height:1.5;margin:18px 0 26px;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.pin{position:absolute;left:0;top:0;display:none;flex-direction:column;align-items:center;text-decoration:none;font-weight:700;font-size:15px;will-change:transform}
+#sky.on~#home .pin{display:flex}
+.pin b{background:#fff;padding:8px 15px;border-radius:99px;box-shadow:0 6px 18px #35182f2e;transition:background .2s,color .2s;white-space:nowrap}.pin:hover b{background:var(--crimson);color:#fff}
+.pin::after{content:"";width:2px;height:20px;background:#fff}
+@media(max-width:1000px),(max-aspect-ratio:1/1){.intro{padding-top:84px}.intro>*{max-width:560px}}
+@media(max-width:760px){.pin{font-size:13px}.pin b{padding:7px 11px}.pin::after{height:13px}.intro p{margin:12px 0 18px}}
+.mist{position:absolute;left:0;right:0;bottom:-1px;height:clamp(50px,9vh,96px);background:linear-gradient(#fff0,#ffffffb8 62%,#fff);pointer-events:none}
+</style>
+<div id="sky" aria-hidden="true"></div>
+<header id="top"><a href="#home">Ankita Kumari</a>
+<nav id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button></header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero" id="hero">
-      <div class="hero__text reveal">
-        <p class="hero__eyebrow"><span class="dot"></span> AI/ML Engineer · Bengaluru, India</p>
-        <h1 class="hero__title">
-          Hi, I'm <span class="grad">Ankita Kumari</span>.
-          <span class="hero__subtitle">I build <span class="grad">Generative&nbsp;AI</span> &amp; agentic systems.</span>
-        </h1>
-        <p class="hero__lede">
-          I architect production-grade LLM, RAG, and multi-agent solutions on Azure &amp; Databricks —
-          turning complex data into measurable business impact.
-        </p>
-        <div class="hero__cta">
-          <a href="#projects" class="btn btn--solid">View my work</a>
-          <a href="#contact" class="btn btn--ghost">Get in touch</a>
-        </div>
-        <div class="hero__stats">
-          <div class="stat"><b>3+</b><span>Years building AI</span></div>
-          <div class="stat"><b>$2M</b><span>Cost savings delivered</span></div>
-          <div class="stat"><b>$24M</b><span>Financial risk flagged</span></div>
-        </div>
-      </div>
-      <div class="hero__photo reveal">
-        <div class="hero__photo-frame">
-          <img src="profile.jpg" alt="Ankita Kumari" loading="eager" />
-        </div>
-      </div>
-    </section>
+<section id="home">
+<div class="intro"><h1>Ankita Kumari</h1>
+<p>AI engineer in Bengaluru. I build multi-agent and retrieval systems that cite their sources, know when to ask a person, and hold up in production.</p>
+<div class="cta"><a class="btn" href="#projects">See my work</a><a class="btn alt" href="#contact">Get in touch</a></div></div>
+<a class="pin" href="#about" data-at="house"><b>About me</b></a>
+<a class="pin" href="#skills" data-at="tree"><b>Skills</b></a>
+<a class="pin" href="#experience" data-at="path"><b>Experience</b></a>
+<a class="pin" href="#projects" data-at="pond"><b>Projects</b></a>
+<div class="mist"></div>
+</section>
 
-    <!-- About -->
-    <section class="section" id="about">
-      <div class="section__head reveal">
-        <span class="section__num">01</span>
-        <h2>About</h2>
-      </div>
-      <div class="about reveal">
-        <div class="about__text">
-          <p>
-            I'm an AI/ML Engineer with 3+ years of experience architecting <strong>LLM, RAG, and
-            multi-agent systems</strong> that ship to production. My work spans multimodal chatbots,
-            DevSecOps automation, and forecasting pipelines — all built with a focus on reliability,
-            guardrails, and real business outcomes.
-          </p>
-          <p>
-            I care about the full lifecycle: from prompt engineering and agent orchestration with
-            LangGraph, to deployment on Azure and Databricks, to the evaluation loops that keep
-            systems trustworthy. I've delivered <strong>$2M in cost savings</strong> and helped flag
-            <strong>$24M in financial risk</strong> along the way.
-          </p>
-          <ul class="about__chips">
-            <li>Generative AI</li>
-            <li>Agentic Systems</li>
-            <li>RAG</li>
-            <li>LLMs</li>
-            <li>MLOps</li>
-          </ul>
-        </div>
-        <aside class="about__card">
-          <h3>Highlights</h3>
-          <ul>
-            <li><span>🎓</span> B.Tech CSE, Amity University · CGPA 9.11</li>
-            <li><span>📄</span> IEEE Publication — Vision360: Image Captioning</li>
-            <li><span>☁️</span> Microsoft Certified: Azure AI Engineer Associate</li>
-            <li><span>🏆</span> 96% accuracy CV model for safety-gear detection</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
 
-    <!-- Skills -->
-    <section class="section" id="skills">
-      <div class="section__head reveal">
-        <span class="section__num">02</span>
-        <h2>Skills</h2>
-      </div>
-      <div class="skills">
-        <article class="skill-card reveal">
-          <h3>Languages</h3>
-          <div class="tags">
-            <span>Python</span><span>C++</span><span>SQL</span>
-          </div>
-        </article>
-        <article class="skill-card reveal">
-          <h3>AI / ML</h3>
-          <div class="tags">
-            <span>LLMs</span><span>Generative AI</span><span>RAG</span><span>Agentic Systems</span>
-            <span>NLP</span><span>Transformers</span><span>Computer Vision</span><span>YOLO</span>
-            <span>Forecasting</span><span>Recommender Systems</span>
-          </div>
-        </article>
-        <article class="skill-card reveal">
-          <h3>Frameworks</h3>
-          <div class="tags">
-            <span>PyTorch</span><span>Hugging Face</span><span>LangChain</span><span>LangGraph</span>
-            <span>LangSmith</span><span>FastAPI</span><span>Flask</span><span>Streamlit</span>
-            <span>FAISS</span><span>ChromaDB</span>
-          </div>
-        </article>
-        <article class="skill-card reveal">
-          <h3>Cloud &amp; Data</h3>
-          <div class="tags">
-            <span>Azure OpenAI</span><span>Azure AI Search</span><span>Azure Data Factory</span>
-            <span>Databricks</span><span>SQL Server</span><span>MongoDB</span>
-          </div>
-        </article>
-        <article class="skill-card reveal">
-          <h3>DevOps</h3>
-          <div class="tags">
-            <span>Docker</span><span>Git</span><span>Vector DBs</span><span>Data Pipelines</span>
-          </div>
-        </article>
-      </div>
-    </section>
+<style>
+#about{overflow:clip;background:#fff;padding-top:clamp(40px,5vw,72px)}
+.who{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:center}
+.window{perspective:1000px;position:relative;max-width:400px}
+.frame{position:relative;transform-style:preserve-3d;transform:rotateY(var(--ry,9deg)) rotateX(var(--rx,2deg));transition:transform .3s ease-out}
+.frame::before{content:"";position:absolute;inset:0;border-radius:200px 200px 14px 14px;background:var(--pink);transform:translateZ(-50px) translate(26px,22px)}
+.frame img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%;border-radius:200px 200px 14px 14px;border:10px solid #fff;box-shadow:0 24px 50px #35182f33}
+.frame .sprig{position:absolute;width:74%;max-width:none;height:auto;right:-37%;top:3%;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;transform:translateZ(-30px) scaleX(-1) rotate(-8deg);filter:drop-shadow(0 14px 12px #2c1c2840)}
+.who p{margin-top:18px;max-width:62ch}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:clamp(44px,6vw,80px);border-top:1px solid var(--line);padding-top:28px}
+.nums b{display:block;font:700 clamp(32px,4vw,48px)/1.1 "Shippori Mincho",Georgia,serif;color:var(--crimson)}.nums span{color:var(--soft);display:block;margin-top:6px;line-height:1.4;max-width:24ch}
+@media(max-width:760px){.who{grid-template-columns:minmax(0,1fr)}.window{width:78%;max-width:320px}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="about"><div class="in">
+<div class="who">
+<div class="window" data-tilt><div class="frame"><img src="profile.jpg" alt="Ankita Kumari, smiling, seated at a table" width="760" height="1013">
+<img class="sprig" src="garden/sprig.webp" alt=""></div></div>
+<div><h2>I care most about whether the answer is right</h2>
+<p>I have 4+ years of experience in Python development, building and shipping agent and retrieval-augmented generation (RAG) systems at Shell and H&amp;MV Engineering.</p>
+<p>My work runs from multi-agent routing and state in LangGraph to the FastAPI services and data pipelines behind it. Along the way I look after quality, safety, cost and latency: grounded answers with citations, prompt-injection guards, evaluation benchmarks, token limits and streaming.</p>
+<p>I'm a Microsoft Certified Azure AI Engineer Associate and an IEEE-published author.</p></div></div>
+<div class="nums"><div><b>1,700+</b><span>tenders covered by a document platform I designed</span></div><div><b>~$24M</b><span>potential budget risk flagged early by forecasting</span></div><div><b>~$100K</b><span>saved each year by automating a knowledge audit</span></div><div><b>$30K</b><span>annual value from an automated log pipeline</span></div></div>
+</div></section>
 
-    <!-- Experience -->
-    <section class="section" id="experience">
-      <div class="section__head reveal">
-        <span class="section__num">03</span>
-        <h2>Experience</h2>
-      </div>
-      <div class="timeline">
-        <article class="tl-item reveal">
-          <div class="tl-marker"></div>
-          <div class="tl-body">
-            <div class="tl-top">
-              <h3>Artificial Intelligence Engineer</h3>
-              <span class="tl-date">Nov 2025 — Present</span>
-            </div>
-            <p class="tl-org">Shell · Bengaluru</p>
-            <ul>
-              <li>Built a multimodal finance-planning chatbot using LangGraph with text-to-SQL and vector-search agents.</li>
-              <li>Shipped a GenAI ServiceNow chatbot (FastAPI, LangGraph) with semantic reranking and hallucination guards.</li>
-              <li>Developed a multi-agent DevSecOps remediation system that ingests risk reports and auto-drafts GitHub PRs.</li>
-              <li>Created an Opportunity Classifier (GPT-4o, Pydantic v2) with confidence scoring and prompt-injection protection.</li>
-              <li>Designed stateful LangGraph agents for SAP access-management workflows with compliance audit trails.</li>
-            </ul>
-          </div>
-        </article>
+<style>
+#skills{background:var(--pink);overflow:hidden}
+.bough{display:block;position:relative;z-index:1;width:calc(var(--b)*103.4);max-width:none;margin:-14px 0 0 calc(50% - 50vw);-webkit-mask:linear-gradient(#000 90%,#0000);mask:linear-gradient(#000 90%,#0000);filter:drop-shadow(0 18px 14px #2c1c2826);pointer-events:none}
+#skills{--b:max(1vw,10px)}#skills h2{position:relative;z-index:2}
+.tags>div .tag:first-child::before{height:calc(var(--drop) + 24px + var(--b)*var(--up,14))}.tags>div:nth-child(2),.tags>div:nth-child(3){--up:7.6}.tags>div:nth-child(4){--up:14.6}
+@media(max-width:520px){.tags>div:nth-child(n+2) .tag:first-child::before{height:calc(var(--drop) + 24px)}}
+.tags{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 22px;align-items:start;--b:max(1vw,10px);margin-top:calc(var(--b)*-6.6);perspective:1100px}
+.tag{position:relative;margin-top:var(--drop);background:#fffdfb;border-radius:4px;padding:42px 20px 22px;box-shadow:0 1px 2px #2c1c2822,0 18px 30px #2c1c2824;transform-origin:50% calc(-1*var(--drop));transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.tag:hover{transform:rotateY(-9deg) rotateZ(1.4deg)}
+.tag::before{content:"";position:absolute;left:50%;bottom:calc(100% - 20px);width:2px;height:calc(var(--drop) + 24px);background:var(--crimson)}
+.tag::after{content:"";position:absolute;left:calc(50% - 10px);top:14px;width:16px;height:16px;border-radius:50%;background:var(--pink);border:3px solid var(--crimson)}
+.tag h3{font-size:20px}.tag li{padding:7px 0;border-bottom:1px solid #efe2e2;line-height:1.35;font-size:16px}.tag li:last-child{border:0;padding-bottom:0}.tag ul{margin-top:8px}
+@media(max-width:1000px){.tags{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:521px) and (max-width:1000px){.tags>div:nth-child(n+3) .tag:first-child{margin-top:28px}.tags>div:nth-child(n+3) .tag:first-child::before{display:none}}
+@media(max-width:520px){.tags{grid-template-columns:minmax(0,1fr);max-width:330px;margin-inline:auto}.tag{--drop:40px!important}.tag li{display:inline}.tag li:not(:last-child)::after{content:", "}.tag li{border:0;padding:0}}
+</style>
+<section class="band" id="skills"><div class="in"><h2>Skills</h2>
+<img class="bough" src="garden/branch.webp" alt="" loading="lazy">
+<div class="tags" id="tags"></div></div></section>
 
-        <article class="tl-item reveal">
-          <div class="tl-marker"></div>
-          <div class="tl-body">
-            <div class="tl-top">
-              <h3>Software Engineer</h3>
-              <span class="tl-date">Aug 2022 — Nov 2025</span>
-            </div>
-            <p class="tl-org">Shell · Bengaluru</p>
-            <ul>
-              <li>Migrated legacy data to Azure via Integration Runtime and Azure Data Factory.</li>
-              <li>Automated $1.97B Operating Plan budget tracking with Prophet / Exponential Smoothing forecasting, flagging $24M in risk.</li>
-              <li>Built a Finance RAG chatbot POC and a Knowledge Article duplicate-detection system using Transformers (saved $100K annually).</li>
-              <li>Delivered log-insight extraction generating $30K in annual value.</li>
-              <li>Built a Safety Gear Detection POC reaching 96% accuracy using InceptionV3, ResNet, and YOLOv4.</li>
-            </ul>
-          </div>
-        </article>
+<style>
+#experience{background:var(--moss);color:#f4f5ef}
+.path{margin-top:44px;position:relative}
+.role{display:grid;grid-template-columns:minmax(0,4fr) 76px minmax(0,8fr);gap:0 26px;padding-bottom:48px;position:relative}.role:last-child{padding-bottom:0}
+.role p{color:#c3cfc3}.role h3{font-size:25px}
+.stone{position:relative}.stone img{position:absolute;left:50%;width:62px;margin-left:-31px;filter:drop-shadow(0 9px 7px #0a120dcc)}
+.stone img:first-child{width:92px;margin-left:-46px;top:-6px}
+.role ul{max-width:68ch}.role li{padding-bottom:12px}
+@media(max-width:760px){.role{grid-template-columns:44px minmax(0,1fr);gap:0 16px}.role>div:first-child{grid-column:2;margin-bottom:14px}.stone{grid-column:1;grid-row:1/3}.stone img{width:36px;margin-left:-18px}.stone img:first-child{width:52px;margin-left:-26px}.role ul{grid-column:2}}
+</style>
+<section class="band" id="experience"><div class="in"><h2>Experience</h2><div class="path" id="roles"></div></div></section>
 
-        <article class="tl-item reveal">
-          <div class="tl-marker"></div>
-          <div class="tl-body">
-            <div class="tl-top">
-              <h3>Machine Learning Intern</h3>
-              <span class="tl-date">May — Jul 2021</span>
-            </div>
-            <p class="tl-org">Ulavi Technologies · Singapore</p>
-            <ul>
-              <li>Built a persona-specific travel recommendation system (Python, Flask, Node.js, MongoDB).</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
+<style>
+#projects{background:var(--pale)}
+#projects .in>p{margin-top:14px;max-width:60ch;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;margin-top:40px}
+.card{grid-column:span 2;perspective:1100px}.card.big{grid-column:span 6}.card.half{grid-column:span 3}
+.card>div{height:100%;display:flex;flex-direction:column;background:#fff;border-radius:8px;padding:28px;box-shadow:0 14px 34px #2c1c2816;transform-style:preserve-3d;transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .25s ease-out,box-shadow .25s}
+.card:hover>div{box-shadow:0 26px 50px #2c1c2830}
+.card h3,.card p,.flow{transition:transform .25s ease-out}.card:hover h3{transform:translateZ(28px)}.card p{margin:10px 0 22px;color:var(--soft)}.card:hover p{transform:translateZ(16px)}
+.card.big>div{background:var(--crimson);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;padding:clamp(28px,4vw,48px);align-items:center}.big h3{font-size:clamp(26px,3vw,36px)}.card.big p{color:#fbe6ec;margin-bottom:0}
+.flow{margin-top:auto}.card:hover .flow{transform:translateZ(38px)}
+.flow li{position:relative;background:var(--pink);border-radius:5px;padding:8px 14px;font-weight:500;font-size:15px;line-height:1.35}.flow li+li{margin-top:16px}
+.flow li+li::before{content:"";position:absolute;left:24px;top:-16px;width:2px;height:16px;background:var(--crimson)}
+.flow .fork{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:none;padding:0}.fork span{background:var(--pink);border-radius:5px;padding:8px 14px}
+.flow li:last-child{background:var(--moss);color:#fff}
+.big .flow li{background:#fff;color:var(--ink)}.big .flow li+li::before{background:#fff}.big .flow li:last-child{background:var(--ink);color:#fff}
+.repos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-top:20px}.repos a{display:block;padding:18px 0;border-top:2px solid var(--crimson);text-decoration:none}.repos b{display:block;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;overflow-wrap:anywhere}.repos a:hover b{text-decoration-color:var(--crimson)}.repos span{color:var(--soft)}
+#projects h3.sub{margin-top:56px;font-size:27px}
+@media(max-width:900px){.card,.card.half{grid-column:span 6}.card.big>div{grid-template-columns:minmax(0,1fr);gap:26px}.repos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects"><div class="in"><h2>Projects</h2><p>Systems I designed and built at work, with the path a request takes through each one.</p>
+<div class="cards" id="cards"></div>
+<h3 class="sub">Open source on GitHub</h3>
+<div class="repos">
+<a href="https://github.com/AnkitaKrishnan/hierarchical-clustering-visualizer"><b>Hierarchical clustering visualizer</b><span>Click to add points and watch the proximity matrix and dendrogram build step by step.</span></a>
+<a href="https://github.com/AnkitaKrishnan/Conversational-data-query-chatbot"><b>Conversational data query chatbot</b><span>Ask questions in plain language across a historical and a forecast dataset.</span></a>
+<a href="https://github.com/AnkitaKrishnan/DataValidator_EasierThanVlookUp"><b>Data validator</b><span>A simpler way than VLOOKUP to check one sheet against another.</span></a></div>
+</div></section>
 
-    <!-- Projects -->
-    <section class="section" id="projects">
-      <div class="section__head reveal">
-        <span class="section__num">04</span>
-        <h2>Projects</h2>
-      </div>
-      <div class="projects">
-        <article class="proj reveal">
-          <div class="proj__top">
-            <span class="proj__icon">🤖</span>
-            <div class="proj__links"><a href="https://github.com/ankitakrishnan" target="_blank" rel="noopener" aria-label="GitHub">↗</a></div>
-          </div>
-          <h3>Multimodal Finance Chatbot</h3>
-          <p>LangGraph system routing between structured (text-to-SQL) and unstructured (vector-search) agents for finance planning.</p>
-          <div class="tags"><span>LangGraph</span><span>Text-to-SQL</span><span>RAG</span></div>
-        </article>
+<style>
+#learning{background:#fff;padding-bottom:clamp(110px,13vw,190px)}
+.learn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,4vw,56px);margin-top:36px}
+.learn h3{padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:16px}.learn p+p,.learn li+li{margin-top:12px}.learn small{font-size:16px;color:var(--soft);display:block;line-height:1.45}.learn a{text-underline-offset:4px;text-decoration-color:var(--crimson)}
+@media(max-width:860px){.learn{grid-template-columns:minmax(0,1fr)}}
+#contact{position:relative;z-index:1;min-height:100vh;min-height:100svh;color:#fff;padding:clamp(80px,17vh,170px) var(--gut) 90px;display:flex;flex-direction:column}
+#contact .in{max-width:none;width:100%;margin:0}#contact .in>*{max-width:clamp(300px,31vw,440px)}@media(max-width:1000px),(max-aspect-ratio:1/1){#contact .in>*{max-width:560px}}
+#contact p{font-size:19px;margin:16px 0 24px}#contact ul{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:20px}#contact li a{display:inline-flex;min-height:44px;align-items:center;font-weight:700;text-underline-offset:5px}
+#contact .btn{overflow-wrap:anywhere}
+footer{position:absolute;left:0;right:0;bottom:0;padding:18px var(--gut);font-size:15px;background:#14101fb8}
+@media(max-width:760px){#contact{padding-top:84px}}
+</style>
+<section class="band" id="learning"><div class="in"><h2>Education and credentials</h2><div class="learn">
+<div><h3>Education</h3><p><b>B.Tech., Computer Science and Engineering</b><small>Amity University, 2018 to 2022</small></p><p><b>CGPA 9.11 out of 10</b></p></div>
+<div><h3>Certifications</h3><ul><li><b>Azure AI Engineer Associate</b><small>Microsoft</small></li><li><b>Generative AI with Large Language Models</b><small>AWS and DeepLearning.AI</small></li><li><b>Machine Learning Specialization</b><small>Stanford and DeepLearning.AI</small></li><li><b>CS50's Introduction to AI with Python</b><small>Harvard</small></li></ul></div>
+<div><h3>Publication</h3><p><a href="https://ieeexplore.ieee.org/document/9734167"><b>Vision360: Image Caption Generation using Encoder-Decoder Model</b></a><small>A. Kumari, A. Chauhan, et al. IEEE Confluence, January 2022</small></p></div>
+</div></div></section>
 
-        <article class="proj reveal">
-          <div class="proj__top">
-            <span class="proj__icon">💬</span>
-            <div class="proj__links"><a href="https://github.com/ankitakrishnan" target="_blank" rel="noopener" aria-label="GitHub">↗</a></div>
-          </div>
-          <h3>GenAI ServiceNow Support Bot</h3>
-          <p>FastAPI + Docker deployment delivering citation-backed answers with semantic reranking and hallucination guards.</p>
-          <div class="tags"><span>FastAPI</span><span>Docker</span><span>Reranking</span></div>
-        </article>
+<section id="contact">
+<div class="in"><h2>Get in touch</h2><p>I'm open to roles and collaborations in generative AI, agent systems and applied machine learning.</p>
+<a class="btn" href="mailto:ankitakri.720@gmail.com">ankitakri.720@gmail.com</a>
+<ul><li><a href="https://linkedin.com/in/ankitak-dev">LinkedIn</a></li><li><a href="https://github.com/ankitakrishnan">GitHub</a></li><li><a href="https://leetcode.com/u/AnkitaKrishnan">LeetCode</a></li></ul></div>
+<footer><div>Ankita Kumari, Bengaluru, India</div></footer></section>
 
-        <article class="proj reveal">
-          <div class="proj__top">
-            <span class="proj__icon">🛡️</span>
-            <div class="proj__links"><a href="https://github.com/ankitakrishnan" target="_blank" rel="noopener" aria-label="GitHub">↗</a></div>
-          </div>
-          <h3>DevSecOps Remediation System</h3>
-          <p>Multi-agent automation that ingests vulnerability reports and auto-drafts dependency-remediation GitHub PRs.</p>
-          <div class="tags"><span>Multi-Agent</span><span>GitHub API</span><span>Security</span></div>
-        </article>
+<!-- ============ Content: edit these lists to update the page ============ -->
+<script>
+{
+const skills=[
+["Agent systems","LangGraph|LangChain|Multi-agent routing|State and memory|Human-in-the-loop checkpoints|Tool calling|Model Context Protocol (MCP)|Text-to-SQL|Prompt engineering"],
+["RAG and retrieval","Embeddings|Vector search|Semantic reranking|Grounded answers with citations|Azure AI Search|FAISS|ChromaDB"],
+["Quality, safety and cost","LLM evaluation benchmarks|LangSmith|Hallucination guardrails|Prompt-injection guards|Token budgeting|Cost tracking|SSE streaming|Retry handling"],
+["Languages","Python|SQL|Java|C++"],
+["Cloud and DevOps","Azure OpenAI|Container Apps and App Service|Data Factory, ADLS, Key Vault|Databricks|Docker|CI/CD (Azure Pipelines)|Git|OAuth 2.0 (Entra ID)|Managed identities|Least-privilege access"],
+["Backend and databases","FastAPI|Flask|RESTful APIs|Pydantic|SQL Server|Azure SQL|MongoDB|Automated testing|Apache Kafka"],
+["Machine learning","PyTorch|Hugging Face Transformers|NLP|Deep learning|Time-series forecasting (Prophet)"],
+["AI-assisted development","Claude"]];
+const roles=[
+["Artificial Intelligence Engineer","H&MV Engineering, Bengaluru","Oct 2026 to present",["Architected the Tender Document Intelligence platform, replacing manual review by 4–5 bid managers.","Built an evaluation benchmark to measure and improve how accurately it detects revisions, with per-tender token limits to control cost.","Designed the review checkpoint: results the AI is not confident about are flagged, and the user makes the final decision."]],
+["Artificial Intelligence Engineer","Shell, Bengaluru","Nov 2025 to Oct 2026",["Shipped four LLM systems: a support assistant, a finance planning assistant, a security remediation system and an opportunity classifier.","Containerized the support assistant with Docker on Azure App Service and automated weekly Databricks re-indexing so its answers stay current."]],
+["Software Engineer","Shell, Bengaluru","Aug 2022 to Nov 2025",["Built a Python pipeline that extracts application usage data from on-premises logs.","Migrated legacy on-premises data to Azure with Data Factory, and engineered contractual reporting pipelines on SQL Server and Databricks.","Detected duplicate knowledge articles with Transformer embeddings and added sentiment analysis of user comments, automating the Article Quality Index audit.","Built proofs of concept: a RAG chatbot over finance data that earned a strong commendation from leadership, a Llama 3 domain chatbot, and a recommendation engine for the SHINE self-healing tool."]],
+["Machine Learning Intern","Ulavi Technologies, Singapore (remote)","May to Jul 2021",["Built a persona-specific travel recommendation system with Python, Flask, Node.js and MongoDB, and owned its machine learning backend."]]];
+const cards=[
+["big","Tender Document Intelligence","A multimodal platform that classifies, de-duplicates and version-tracks PDF, Office, image and CAD files, then writes the change summaries. A grounding check blocks made-up details, and an MCP server exposes the platform to LLM agents as tools.",["Tender files arrive in any format","Vision models and embeddings sort and compare versions","Grounding check against the source","Change summary, or a flag for a person to decide"]],
+["half","ServiceNow support assistant","Cuts answer lookup from minutes to seconds and deflects first-line tickets to self-service, with chat memory that persists across threads.",["Employee's question","Azure AI Search with semantic reranking","Tool-calling agents and guardrails","Answer with citations"]],
+["half","Finance planning assistant","One interface for finance users to both warehouse data and unstructured documents, built in LangGraph.",["Finance question","Supervisor agent picks a route",["Text-to-SQL agent","Vector-search agent"],"One answer"]],
+["","DevSecOps remediation","Reduces the mean time to fix vulnerabilities, leaked secrets and git-history exposures.",["Apiiro risk report","Specialist agent per finding","Safe version from OSV.dev","Drafted GitHub pull request"]],
+["","Opportunity classifier","Sorts 100+ business opportunities into nine automation patterns, cutting triage from days to minutes.",["Business opportunity","Prompt-injection guard","GPT-4o with Pydantic checks","Pattern and confidence score"]],
+["","Budget forecasting","Automated tracking of a $1.97B operating plan, so risk could be handled before it landed.",["Operating plan data","Prophet and exponential smoothing","Forecast against plan","Early risk flags"]]];
+const $=i=>document.getElementById(i),e=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const tag=([h,l],i)=>`<div class="tag" style="--drop:${[58,86,50,74,64,48,78,56][i]}px"><h3>${e(h)}</h3><ul>${l.split("|").map(x=>`<li>${e(x)}</li>`).join("")}</ul></div>`;
+/* four strings, two tags on each */
+$("tags").innerHTML=[[0,6],[1,2],[5,3],[4,7]].map(c=>`<div>${c.map(i=>tag(skills[i],i)).join("")}</div>`).join("");
+$("roles").innerHTML=roles.map(([t,o,d,l])=>`<div class="role"><div><h3>${e(t)}</h3><p>${e(o)}</p><p>${d}</p></div><div class="stone" aria-hidden="true"><img src="garden/stone3.webp" alt="">${l.length>1?l.slice(0,3).map((_,i)=>`<img src="garden/stone${[5,8,3][i]}.webp" alt="" style="top:${64+i*50}px;translate:${i%2?20:-16}% 0">`).join(""):""}</div><ul>${l.map(x=>`<li>${e(x)}</li>`).join("")}</ul></div>`).join("");
+$("cards").innerHTML=cards.map(([c,h,p,f])=>`<article class="card ${c}" data-tilt><div><div><h3>${h}</h3><p>${p}</p></div><ol class="flow" style="padding:0;margin-bottom:0;list-style:none">${f.map(x=>Array.isArray(x)?`<li class="fork">${x.map(y=>`<span>${y}</span>`).join("")}</li>`:`<li>${e(x)}</li>`).join("")}</ol></div></article>`).join("");
 
-        <article class="proj reveal">
-          <div class="proj__top">
-            <span class="proj__icon">📈</span>
-            <div class="proj__links"><a href="https://github.com/ankitakrishnan" target="_blank" rel="noopener" aria-label="GitHub">↗</a></div>
-          </div>
-          <h3>Budget Forecasting &amp; Risk</h3>
-          <p>Prophet-based forecasting tracking a $1.97B operating budget, surfacing $24M in financial risk automatically.</p>
-          <div class="tags"><span>Prophet</span><span>Forecasting</span><span>Time Series</span></div>
-        </article>
+const top=$("top"),menu=$("menu"),bar=()=>top.classList.toggle("solid",scrollY>innerHeight*.8);
+addEventListener("scroll",bar,{passive:true});bar();
+const setMenu=o=>{top.classList.toggle("open",o);menu.setAttribute("aria-expanded",o)};
+menu.onclick=()=>setMenu(!top.classList.contains("open"));
+$("links").onclick=()=>setMenu(false);addEventListener("keydown",k=>k.key=="Escape"&&setMenu(false));
 
-        <article class="proj reveal">
-          <div class="proj__top">
-            <span class="proj__icon">👷</span>
-            <div class="proj__links"><a href="https://github.com/ankitakrishnan" target="_blank" rel="noopener" aria-label="GitHub">↗</a></div>
-          </div>
-          <h3>Safety Gear Detection</h3>
-          <p>Computer-vision model reaching 96% accuracy using InceptionV3, ResNet, and YOLOv4 for PPE compliance.</p>
-          <div class="tags"><span>YOLOv4</span><span>ResNet</span><span>Computer Vision</span></div>
-        </article>
+/* Content eases in as it scrolls into view; skill tags swing on their strings */
+if(window.IntersectionObserver&&matchMedia("(prefers-reduced-motion:no-preference)").matches){
+ let first=true;const ease="cubic-bezier(.2,.7,.2,1)",io=new IntersectionObserver(list=>{let n=0;for(const x of list){if(!x.isIntersecting)continue;const el=x.target;io.unobserve(el);if(first||x.boundingClientRect.top<0)continue;
+  const swing=el.classList.contains("tag");el.animate(swing?[{opacity:0,rotate:"2.5deg"},{opacity:1,rotate:"-1deg",offset:.55},{opacity:1,rotate:"0deg"}]:[{opacity:0,translate:"0 28px"},{opacity:1,translate:"0 0"}],{duration:swing?1000:700,delay:Math.min(n++,4)*70,easing:swing?"ease-in-out":ease,fill:"backwards"})}first=false});
+ for(const el of document.querySelectorAll(".window,.who>div:last-child,.nums>div,.tag,.role,.card,.repos a,.learn>div"))io.observe(el)}
 
-        <article class="proj reveal">
-          <div class="proj__top">
-            <span class="proj__icon">🔍</span>
-            <div class="proj__links"><a href="https://github.com/ankitakrishnan" target="_blank" rel="noopener" aria-label="GitHub">↗</a></div>
-          </div>
-          <h3>Knowledge Article Dedup</h3>
-          <p>Transformer-based duplicate-detection pipeline using NLP embeddings — saved $100K annually in support overhead.</p>
-          <div class="tags"><span>Transformers</span><span>NLP</span><span>Embeddings</span></div>
-        </article>
-      </div>
-    </section>
+/* Cards and the photo lean toward the pointer */
+if(matchMedia("(hover:hover) and (prefers-reduced-motion:no-preference)").matches)for(const c of document.querySelectorAll("[data-tilt]")){
+ const k=c.classList.contains("big")?4:c.classList.contains("window")?16:9;
+ c.onpointermove=v=>{const r=c.getBoundingClientRect();c.style.setProperty("--ry",((v.clientX-r.left)/r.width-.5)*k+"deg");c.style.setProperty("--rx",(.5-(v.clientY-r.top)/r.height)*k+"deg")};
+ c.onpointerleave=()=>{c.style.removeProperty("--ry");c.style.removeProperty("--rx")}}
+}
+</script>
 
-    <!-- Education & Certs -->
-    <section class="section" id="more">
-      <div class="grid-2">
-        <div class="reveal">
-          <div class="section__head section__head--sm">
-            <span class="section__num">05</span>
-            <h2>Education</h2>
-          </div>
-          <div class="edu">
-            <h3>B.Tech, Computer Science &amp; Engineering</h3>
-            <p class="edu__org">Amity University · Jul 2018 — May 2022</p>
-            <p class="edu__meta">CGPA 9.11 · Coursework: Harvard CS50 AI, Stanford ML Specialization &amp; Statistics</p>
-          </div>
-          <div class="edu">
-            <h3>Publication — IEEE Confluence</h3>
-            <p class="edu__org">Vision360: Image Caption Generation · Jan 2022</p>
-            <p class="edu__meta">Encoder-decoder architecture for automatic image captioning.</p>
-          </div>
-        </div>
-        <div class="reveal">
-          <div class="section__head section__head--sm">
-            <span class="section__num">06</span>
-            <h2>Certifications</h2>
-          </div>
-          <ul class="certs">
-            <li>Microsoft Certified: Azure AI Engineer Associate</li>
-            <li>Generative AI with LLMs — DeepLearning.AI</li>
-            <li>Machine Learning Specialization — Stanford</li>
-            <li>Introduction to Statistics — Stanford</li>
-            <li>CCNA Routing &amp; Switching — Cisco</li>
-            <li>Prompt Engineering — Shell.ai</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+<!-- ============ The 3D garden ============
+The scene is a path-traced render split into three layers (garden, house, cherry tree).
+Each layer is rebuilt as a surface in space from its depth map, so moving the camera gives true perspective. -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+if(window.THREE)(async()=>{try{
+const T=THREE;T.ColorManagement.enabled=false;const box=document.getElementById("sky"),home=document.getElementById("home"),contact=document.getElementById("contact");
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,small=innerWidth<760,mix=(a,b,t)=>a+(b-a)*t,clamp=(x,a,b)=>Math.min(b,Math.max(a,x)),step=(a,b,x)=>{x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)};
+const R=new T.WebGLRenderer({antialias:true,powerPreference:"high-performance"});R.outputColorSpace=T.LinearSRGBColorSpace;R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new T.Scene(),cam=new T.PerspectiveCamera;cam.matrixAutoUpdate=true;
+/* The camera the scene was rendered with: position, 1 degree upward tilt, 30 mm lens, shifted up */
+const EYE=new T.Vector3(-2.9,2.05,18.9),TILT=Math.PI/180,K=1.2,RATIO=.625,SHIFT=.085,FOCUS=17;
+cam.rotation.x=TILT;
+const D=await(await fetch("garden/depth.json")).json(),[nx,ny]=D.n;
+const load=u=>new Promise((ok,no)=>new T.TextureLoader().load(u,t=>{t.colorSpace=T.NoColorSpace;t.premultiplyAlpha=true;t.generateMipmaps=true;t.minFilter=T.LinearMipmapLinearFilter;t.anisotropy=4;ok(t)},undefined,no));
+const plates=async m=>Promise.all([load(`garden/${m}-garden.webp`),load(`garden/${m}-house.webp`),load(`garden/${m}-tree.webp`)]);
+const day=await plates("day");let dusk=null;
+const time={value:0},skyC={value:new T.Color(D.sky[0])};S.background=null;
+const V=(x,y,z)=>new T.Vector3(x,z,-y); /* scene metres: x right, y away, z up */
+const layers=["bg","house","tree"].map((name,k)=>{
+ const g=new T.PlaneGeometry(1,1,nx-1,ny-1),p=g.attributes.position,uv=g.attributes.uv,z=D[name],v=new T.Vector3,e=new T.Euler(TILT,0,0);
+ for(let i=0;i<p.count;i++){const d=z[i]/100;v.set((uv.getX(i)-.5)*K*d,((uv.getY(i)-.5)*RATIO+SHIFT)*K*d,-d).applyEuler(e).add(EYE);p.setXYZ(i,v.x,v.y,v.z)}
+ const m=new T.ShaderMaterial({uniforms:{map:{value:day[k]},time,sky:skyC},transparent:true,depthTest:false,depthWrite:false,blending:T.CustomBlending,blendSrc:T.OneFactor,blendDst:T.OneMinusSrcAlphaFactor,
+ vertexShader:"varying vec2 u;varying vec3 w;void main(){u=uv;w=position;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}",
+ fragmentShader:"uniform sampler2D map;uniform float time;uniform vec3 sky;varying vec2 u;varying vec3 w;void main(){vec2 q=u;"+[
+ /* pond: slow ripples */"float d=length(vec2((w.x-4.)/1.25,(w.z-7.4)*1.15));float k=(1.-smoothstep(2.,2.6,d))*(1.-smoothstep(.0,.25,w.y+.1));q+=k*vec2(sin(w.z*9.+time*1.1+sin(w.x*3.+time*.6)),cos(w.x*6.+w.z*11.-time*.9))*vec2(.0011,.0016);vec4 c=texture2D(map,q);float f=smoothstep(.80,.995,u.y);gl_FragColor=vec4(mix(c.rgb,sky,f),1.);",
+ "gl_FragColor=texture2D(map,q);",
+ /* tree: boughs stir, trunk stays still */"float k=smoothstep(1.6,5.,w.y);q+=k*vec2(sin(time*.9+w.x*.8+w.y*.5)*.0011+sin(time*2.3+w.x*4.+w.y*3.)*.00035,sin(time*.7+w.x*1.1)*.0007);gl_FragColor=texture2D(map,q);"][k]+"}"});
+ const o=new T.Mesh(g,m);o.frustumCulled=false;o.renderOrder=k;S.add(o);return m});
 
-    <!-- Contact -->
-    <section class="section contact" id="contact">
-      <div class="contact__inner reveal">
-        <span class="section__num">07</span>
-        <h2>Let's build something intelligent.</h2>
-        <p>I'm open to roles and collaborations in Generative AI, agentic systems, and applied ML. Drop me a line.</p>
-        <a href="mailto:ankitakri.720@gmail.com" class="btn btn--solid btn--lg">ankitakri.720@gmail.com</a>
-        <div class="socials">
-          <a href="https://linkedin.com/in/ankitak-dev" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/ankitakrishnan" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://leetcode.com/ankitakrishnan" target="_blank" rel="noopener">LeetCode</a>
-        </div>
-      </div>
-    </section>
-  </main>
+/* Falling petals, drawn soft-edged; the nearest are out of focus */
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647,rr=(a,b)=>a+rnd()*(b-a);
+const petalTex=blur=>{const c=document.createElement("canvas");c.width=c.height=96;const x=c.getContext("2d");x.filter=blur?`blur(${blur}px)`:"none";const g=x.createLinearGradient(0,84,0,12);g.addColorStop(0,"#d98aa0");g.addColorStop(.35,"#efc0cc");g.addColorStop(1,"#fbe9ec");x.fillStyle=g;x.beginPath();x.moveTo(48,84);x.bezierCurveTo(16,66,16,28,38,14);x.lineTo(48,24);x.lineTo(58,14);x.bezierCurveTo(80,28,80,66,48,84);x.fill();const t=new T.CanvasTexture(c);t.colorSpace=T.NoColorSpace;t.premultiplyAlpha=true;return t};
+const tint={value:new T.Color("#fff")},petalG=new T.PlaneGeometry(1,1,4,4);{const p=petalG.attributes.position;for(let i=0;i<p.count;i++)p.setZ(i,(p.getX(i)**2+p.getY(i)**2)*.55)}
+const flock=(n,near,far,size,blur)=>{const m=new T.ShaderMaterial({uniforms:{map:{value:petalTex(blur)},tint},transparent:true,side:T.DoubleSide,depthTest:false,depthWrite:false,blending:T.CustomBlending,blendSrc:T.OneFactor,blendDst:T.OneMinusSrcAlphaFactor,
+ vertexShader:"varying vec2 u;varying float l;void main(){u=uv;vec3 n=normalize(mat3(instanceMatrix)*vec3(0.,0.,1.));l=.74+.26*abs(dot(n,normalize(vec3(-.8,.8,.8))));gl_Position=projectionMatrix*viewMatrix*instanceMatrix*vec4(position,1.);}",
+ fragmentShader:"uniform sampler2D map;uniform vec3 tint;varying vec2 u;varying float l;void main(){vec4 c=texture2D(map,u);gl_FragColor=vec4(c.rgb*l*tint,c.a)*"+(blur?".8":"1.")+";}"});
+ const o=new T.InstancedMesh(petalG,m,n);o.frustumCulled=false;o.renderOrder=5;S.add(o);
+ const f=[...Array(n)].map(()=>{const d=rr(near,far);return{d,x:rr(-.75,.75)*d,y:rr(-.1,1)*d*.5,v:rr(.28,.6),p:rnd()*6.3,s:size*rr(.75,1.25)}});return{o,f}};
+const flocks=[flock(small?70:130,8,17,.085,0),flock(small?8:14,2.2,4,.06,9)],O=new T.Object3D;
+const drift=(dt,t)=>{for(const{o,f}of flocks){f.forEach((q,i)=>{q.y-=q.v*dt;q.x-=(.32+.25*Math.sin(t*.6+q.p))*dt;if(q.y<-.1*q.d||q.x<-.8*q.d){q.y=rr(.25,.5)*q.d;q.x=rr(-.4,.85)*q.d}O.position.set(EYE.x+q.x+Math.sin(t*1.1+q.p)*.12,EYE.y+q.y,EYE.z-q.d);O.rotation.set(t*q.v*2.4+q.p,t*q.v*1.5+q.p*2,q.p+Math.sin(t+q.p)*.6);O.scale.setScalar(q.s);O.updateMatrix();o.setMatrixAt(i,O.matrix)});o.instanceMatrix.needsUpdate=true}};
 
-  <footer class="footer">
-    <p>© <span id="year"></span> Ankita Kumari · Built with care in Bengaluru.</p>
-  </footer>
+let mode=-1;const look=k=>{if(k&&!dusk)k=0;if(k==mode)return;mode=k;const a=k?dusk:day;layers.forEach((m,i)=>m.uniforms.map.value=a[i]);skyC.value.set(D.sky[k]);R.setClearColor(D.sky[k]);tint.value.set(k?"#e3bccb":"#fff");box.classList.toggle("dusk",!!k)};
 
-  <script src="script.js?v=2"></script>
+/* Framing: wide screens crop to the full garden, tall ones centre on house and tree under open sky */
+let W=1,Hh=1,win={};const size=()=>{W=box.clientWidth;Hh=box.clientHeight;R.setSize(W,Hh,false);const a=W/Hh,t=1-step(.7,1.45,a);let w=mix(1.06,.60,t),h=w/a,c=mix(0,.185,t),y0=-.255;if(a>1.5)y0=mix(-.255,-.215,step(1.5,2.2,a));win={l:c-w/2,r:c+w/2,b:y0,t:y0+h}};
+const v=new T.Vector3,spots={house:V(-.9,0,5.75),tree:V(4.7,-.7,6.5),path:V(-1.5,-8.3,.5),pond:V(3.7,-7.6,.15)},pins=[...document.querySelectorAll(".pin")];
+let mx=0,my=0,drag=0,sx=0,sy=0,sd=0,down=null,sp=0,wasEnd=null,pt=0;
+function draw(t){
+ const y=scrollY,vh=innerHeight,ct=contact.getBoundingClientRect().top,atEnd=ct<vh;look(atEnd?1:0);time.value=t;
+ const goal=atEnd?clamp(1-ct/vh,0,1):clamp(y/vh,0,1),gap=clamp(t-pt,0,.1),k=calm?1:1-Math.exp(-gap*4);pt=t;
+ /* the camera glides after the scroll position, at the same pace on any screen refresh rate */
+ sp=calm||atEnd!==wasEnd?goal:sp+(goal-sp)*(1-Math.exp(-gap*9));wasEnd=atEnd;const p=sp;sx+=(mx-sx)*k;sy+=(my-sy)*k;sd+=(drag-sd)*k;
+ const idle=calm?0:Math.sin(t*.22)*.16,dx=clamp(sx*.9+sd+idle,-.85,.85),dy=-sy*.24+(atEnd?0:p*.35),dz=atEnd?p*.5:p*2;
+ cam.position.set(EYE.x+dx,EYE.y+dy,EYE.z-dz);
+ /* shear keeps the house still while everything nearer and farther slides past it */
+ const n=.1,ox=-dx/FOCUS,oy=-dy/FOCUS,z=1;cam.projectionMatrix.makePerspective((win.l*z+ox)*n,(win.r*z+ox)*n,(win.t*z+oy)*n,(win.b*z+oy)*n,n,900);cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert();
+ cam.updateMatrixWorld();R.render(S,cam);
+ if(!atEnd&&y<vh)for(const e of pins){v.copy(spots[e.dataset.at]).applyMatrix4(cam.matrixWorldInverse).applyMatrix4(cam.projectionMatrix);const w=e.offsetWidth/2,x=clamp((v.x*.5+.5)*W,w+10,W-w-10);e.style.transform=`translate(${x-w}px,${(-v.y*.5+.5)*Hh+y-e.offsetHeight}px)`}
+}
+addEventListener("resize",()=>{size();if(calm)draw(0)});size();
+addEventListener("pointermove",e=>{if(e.pointerType=="mouse"){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}if(down!=null){drag=clamp(drag-(e.clientX-down)*.0035,-.8,.8);down=e.clientX;if(calm)draw(0)}},{passive:true});
+for(const s of[home,contact])s.addEventListener("pointerdown",e=>{if(!e.target.closest("a,button"))down=e.clientX});
+for(const n of["pointerup","pointercancel"])addEventListener(n,()=>down=null);
+const seen=()=>!document.hidden&&(scrollY<innerHeight||contact.getBoundingClientRect().top<innerHeight);
+drift(0,0);draw(0);box.append(R.domElement);box.classList.add("on");draw(0);
+plates("dusk").then(a=>{a.forEach(x=>R.initTexture(x));dusk=a;mode=-1;if(calm)draw(0)}).catch(()=>{});
+if(calm)addEventListener("scroll",()=>seen()&&draw(0),{passive:true});
+else{let last=0,sum=0,count=0;
+ /* if a device cannot keep up, draw slightly fewer pixels rather than stutter */
+ const pace=d=>{if(d<=0||d>.2)return;sum+=d;if(++count<45)return;const slow=sum/count>.024,r=R.getPixelRatio();sum=count=0;if(slow&&r>1)R.setPixelRatio(Math.max(1,r*.8))};
+ (function loop(ms){requestAnimationFrame(loop);if(!seen())return;const t=(ms||0)/1000,dt=Math.min(.05,Math.max(0,t-last));pace(t-last);last=t;drift(dt,t);draw(t)})(0)}
+}catch(err){console.warn("3D view unavailable, showing the still image",err);const b=document.getElementById("sky");b.classList.remove("on");const c=document.getElementById("contact"),f=()=>b.classList.toggle("dusk",c.getBoundingClientRect().top<innerHeight);addEventListener("scroll",f,{passive:true});f()}})();
+</script>
 </body>
 </html>
